@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1781690240078" clover="3.2.0">
+  <project timestamp="1781690240079" name="All files">
+    <metrics statements="151" coveredstatements="150" conditionals="138" coveredconditionals="129" methods="74" coveredmethods="74" elements="363" coveredelements="353" complexity="0" loc="151" ncloc="151" packages="8" files="20" classes="20"/>
+    <package name="components">
+      <metrics statements="13" coveredstatements="13" conditionals="12" coveredconditionals="12" methods="7" coveredmethods="7"/>
+      <file name="AuthLayout.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/AuthLayout.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="10" count="79" type="stmt"/>
+        <line num="12" count="79" type="stmt"/>
+      </file>
+      <file name="PasswordStrength.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/PasswordStrength.tsx">
+        <metrics statements="9" coveredstatements="9" conditionals="10" coveredconditionals="10" methods="5" coveredmethods="5"/>
+        <line num="13" count="46" type="cond" truecount="2" falsecount="0"/>
+        <line num="15" count="180" type="stmt"/>
+        <line num="20" count="180" type="stmt"/>
+        <line num="22" count="45" type="stmt"/>
+        <line num="23" count="45" type="stmt"/>
+        <line num="24" count="45" type="stmt"/>
+        <line num="26" count="45" type="stmt"/>
+        <line num="30" count="180" type="stmt"/>
+        <line num="41" count="180" type="stmt"/>
+      </file>
+      <file name="ProtectedRoute.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/ProtectedRoute.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="2" type="cond" truecount="2" falsecount="0"/>
+      </file>
+    </package>
+    <package name="components.dashboard">
+      <metrics statements="31" coveredstatements="31" conditionals="57" coveredconditionals="53" methods="19" coveredmethods="19"/>
+      <file name="PageBtn.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/dashboard/PageBtn.tsx">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="8" count="8" type="stmt"/>
+      </file>
+      <file name="RiskResultCard.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/dashboard/RiskResultCard.tsx">
+        <metrics statements="1" coveredstatements="1" conditionals="12" coveredconditionals="12" methods="1" coveredmethods="1"/>
+        <line num="9" count="4" type="stmt"/>
+      </file>
+      <file name="StatusBadge.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/dashboard/StatusBadge.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+        <line num="9" count="44" type="cond" truecount="2" falsecount="0"/>
+        <line num="12" count="44" type="stmt"/>
+      </file>
+      <file name="TransactionForm.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/dashboard/TransactionForm.tsx">
+        <metrics statements="17" coveredstatements="17" conditionals="24" coveredconditionals="22" methods="8" coveredmethods="8"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="23" count="60" type="stmt"/>
+        <line num="24" count="60" type="stmt"/>
+        <line num="30" count="60" type="stmt"/>
+        <line num="39" count="60" type="stmt"/>
+        <line num="40" count="5" type="stmt"/>
+        <line num="49" count="60" type="stmt"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="51" count="1" type="stmt"/>
+        <line num="52" count="1" type="stmt"/>
+        <line num="55" count="60" type="cond" truecount="2" falsecount="0"/>
+        <line num="57" count="60" type="stmt"/>
+        <line num="71" count="240" type="stmt"/>
+        <line num="74" count="3" type="stmt"/>
+        <line num="94" count="94" type="stmt"/>
+        <line num="120" count="73" type="stmt"/>
+        <line num="126" count="14" type="cond" truecount="1" falsecount="1"/>
+      </file>
+      <file name="TransactionTable.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/dashboard/TransactionTable.tsx">
+        <metrics statements="10" coveredstatements="10" conditionals="17" coveredconditionals="15" methods="8" coveredmethods="8"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="24" count="34" type="stmt"/>
+        <line num="26" count="34" type="stmt"/>
+        <line num="36" count="1" type="stmt"/>
+        <line num="67" count="30" type="stmt"/>
+        <line num="75" count="44" type="stmt"/>
+        <line num="115" count="1" type="stmt"/>
+        <line num="116" count="2" type="stmt"/>
+        <line num="123" count="19" type="stmt"/>
+      </file>
+    </package>
+    <package name="components.ui">
+      <metrics statements="6" coveredstatements="6" conditionals="26" coveredconditionals="24" methods="4" coveredmethods="4"/>
+      <file name="Button.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/ui/Button.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="9" coveredconditionals="8" methods="1" coveredmethods="1"/>
+        <line num="16" count="2" type="stmt"/>
+        <line num="31" count="78" type="stmt"/>
+      </file>
+      <file name="ErrorBanner.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/ui/ErrorBanner.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="6" count="78" type="cond" truecount="2" falsecount="0"/>
+        <line num="7" count="2" type="stmt"/>
+      </file>
+      <file name="InputField.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/components/ui/InputField.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="15" coveredconditionals="14" methods="2" coveredmethods="2"/>
+        <line num="24" count="331" type="stmt"/>
+        <line num="40" count="158" type="stmt"/>
+      </file>
+    </package>
+    <package name="constants">
+      <metrics statements="9" coveredstatements="9" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+      <file name="index.ts" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/constants/index.ts">
+        <metrics statements="9" coveredstatements="9" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+        <line num="1" count="6" type="stmt"/>
+        <line num="8" count="6" type="stmt"/>
+        <line num="16" count="6" type="stmt"/>
+        <line num="21" count="6" type="stmt"/>
+        <line num="97" count="45" type="stmt"/>
+        <line num="98" count="45" type="stmt"/>
+        <line num="99" count="45" type="stmt"/>
+        <line num="100" count="45" type="stmt"/>
+        <line num="105" count="6" type="stmt"/>
+      </file>
+    </package>
+    <package name="context">
+      <metrics statements="28" coveredstatements="27" conditionals="6" coveredconditionals="5" methods="7" coveredmethods="7"/>
+      <file name="AuthContext.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/context/AuthContext.tsx">
+        <metrics statements="28" coveredstatements="27" conditionals="6" coveredconditionals="5" methods="7" coveredmethods="7"/>
+        <line num="11" count="4" type="stmt"/>
+        <line num="14" count="36" type="stmt"/>
+        <line num="15" count="36" type="cond" truecount="2" falsecount="0"/>
+        <line num="16" count="21" type="stmt"/>
+        <line num="17" count="21" type="stmt"/>
+        <line num="19" count="36" type="stmt"/>
+        <line num="23" count="36" type="stmt"/>
+        <line num="24" count="32" type="stmt"/>
+        <line num="27" count="36" type="stmt"/>
+        <line num="28" count="32" type="stmt"/>
+        <line num="29" count="32" type="stmt"/>
+        <line num="30" count="32" type="cond" truecount="2" falsecount="0"/>
+        <line num="32" count="0" type="stmt"/>
+        <line num="36" count="36" type="stmt"/>
+        <line num="38" count="36" type="stmt"/>
+        <line num="39" count="2" type="stmt"/>
+        <line num="40" count="2" type="stmt"/>
+        <line num="41" count="2" type="stmt"/>
+        <line num="42" count="2" type="stmt"/>
+        <line num="45" count="36" type="stmt"/>
+        <line num="46" count="2" type="stmt"/>
+        <line num="47" count="2" type="stmt"/>
+        <line num="48" count="2" type="stmt"/>
+        <line num="49" count="2" type="stmt"/>
+        <line num="52" count="36" type="stmt"/>
+        <line num="69" count="222" type="stmt"/>
+        <line num="70" count="222" type="cond" truecount="1" falsecount="1"/>
+        <line num="71" count="222" type="stmt"/>
+      </file>
+    </package>
+    <package name="hooks">
+      <metrics statements="14" coveredstatements="14" conditionals="1" coveredconditionals="1" methods="10" coveredmethods="10"/>
+      <file name="useLogin.ts" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/hooks/useLogin.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="3"/>
+        <line num="8" count="24" type="stmt"/>
+        <line num="9" count="24" type="stmt"/>
+        <line num="11" count="24" type="stmt"/>
+        <line num="12" count="3" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="15" count="2" type="stmt"/>
+      </file>
+      <file name="useSignup.ts" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/hooks/useSignup.ts">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="6" count="61" type="stmt"/>
+        <line num="7" count="3" type="stmt"/>
+      </file>
+      <file name="useTransactions.ts" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/hooks/useTransactions.ts">
+        <metrics statements="6" coveredstatements="6" conditionals="1" coveredconditionals="1" methods="5" coveredmethods="5"/>
+        <line num="8" count="36" type="stmt"/>
+        <line num="10" count="24" type="stmt"/>
+        <line num="17" count="62" type="stmt"/>
+        <line num="19" count="62" type="stmt"/>
+        <line num="20" count="6" type="stmt"/>
+        <line num="23" count="5" type="stmt"/>
+      </file>
+    </package>
+    <package name="pages">
+      <metrics statements="47" coveredstatements="47" conditionals="36" coveredconditionals="34" methods="22" coveredmethods="22"/>
+      <file name="DashboardPage.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/pages/DashboardPage.tsx">
+        <metrics statements="9" coveredstatements="9" conditionals="4" coveredconditionals="4" methods="2" coveredmethods="2"/>
+        <line num="12" count="34" type="stmt"/>
+        <line num="13" count="34" type="stmt"/>
+        <line num="14" count="34" type="stmt"/>
+        <line num="15" count="34" type="stmt"/>
+        <line num="17" count="34" type="stmt"/>
+        <line num="19" count="34" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="24" count="34" type="stmt"/>
+      </file>
+      <file name="LoginPage.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/pages/LoginPage.tsx">
+        <metrics statements="12" coveredstatements="12" conditionals="10" coveredconditionals="9" methods="6" coveredmethods="6"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="24" count="22" type="stmt"/>
+        <line num="25" count="22" type="stmt"/>
+        <line num="26" count="22" type="stmt"/>
+        <line num="32" count="22" type="stmt"/>
+        <line num="42" count="22" type="stmt"/>
+        <line num="43" count="2" type="stmt"/>
+        <line num="46" count="22" type="cond" truecount="2" falsecount="0"/>
+        <line num="48" count="22" type="stmt"/>
+        <line num="65" count="61" type="stmt"/>
+        <line num="82" count="42" type="stmt"/>
+        <line num="93" count="2" type="stmt"/>
+      </file>
+      <file name="SignupPage.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/pages/SignupPage.tsx">
+        <metrics statements="26" coveredstatements="26" conditionals="22" coveredconditionals="21" methods="14" coveredmethods="14"/>
+        <line num="18" count="1" type="stmt"/>
+        <line num="23" count="4" type="stmt"/>
+        <line num="31" count="59" type="stmt"/>
+        <line num="32" count="59" type="stmt"/>
+        <line num="33" count="59" type="stmt"/>
+        <line num="34" count="59" type="stmt"/>
+        <line num="40" count="59" type="stmt"/>
+        <line num="51" count="59" type="stmt"/>
+        <line num="53" count="59" type="stmt"/>
+        <line num="54" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="55" count="1" type="stmt"/>
+        <line num="56" count="1" type="stmt"/>
+        <line num="60" count="59" type="stmt"/>
+        <line num="61" count="2" type="stmt"/>
+        <line num="69" count="59" type="cond" truecount="2" falsecount="0"/>
+        <line num="71" count="59" type="stmt"/>
+        <line num="76" count="59" type="cond" truecount="2" falsecount="0"/>
+        <line num="77" count="2" type="stmt"/>
+        <line num="99" count="57" type="stmt"/>
+        <line num="118" count="83" type="stmt"/>
+        <line num="135" count="56" type="stmt"/>
+        <line num="146" count="1" type="stmt"/>
+        <line num="163" count="89" type="stmt"/>
+        <line num="182" count="114" type="stmt"/>
+        <line num="187" count="114" type="stmt"/>
+        <line num="189" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="test">
+      <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="test-utils.tsx" path="/home/josh/openverse/React Evaluation/risk_detection_FE/src/test/test-utils.tsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="7" count="3" type="stmt"/>
+        <line num="11" count="28" type="stmt"/>
+        <line num="19" count="28" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
